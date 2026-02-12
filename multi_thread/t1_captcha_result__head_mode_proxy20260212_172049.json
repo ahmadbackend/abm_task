@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "min_score": 0.1,
+  "received_action": "submit",
+  "google_response": {
+    "success": true,
+    "challenge_ts": "2026-02-12T15:20:28Z",
+    "hostname": "cd.captchaaiplus.com",
+    "score": 0.9,
+    "action": "submit"
+  },
+  "notes": [],
+  "debug": {
+    "hostname": "cd.captchaaiplus.com",
+    "server_time": "2026-02-12T15:20:48+00:00"
+  }
+}
