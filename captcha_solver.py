@@ -3,10 +3,13 @@ import os
 from patchright.async_api import async_playwright
 import asyncio, json, datetime
 import random
+
+# Proxy credentials come from environment variables (see .env.example).
+# Never commit real credentials to the repository.
 PROXY = {
-    "server": "https://pr.oxylabs.io:7777",
-    "username": "customer-AHMAD_NSPT0-cc-US",
-    "password": "Thvqz3aTY=0xiuH"
+    "server": os.getenv("PROXY_SERVER", ""),
+    "username": os.getenv("PROXY_USERNAME", ""),
+    "password": os.getenv("PROXY_PASSWORD", ""),
 }
 page_url = "https://cd.captchaaiplus.com/recaptcha-v3-2.php"
 async def humanize(page):
@@ -70,8 +73,11 @@ async def launch_browser():
         print("Saved to", filename)
 
         await browser.close()
-# uncomment to run task1
-#asyncio.run(launch_browser())
+        return captcha_result
+
+
+if __name__ == "__main__":
+    asyncio.run(launch_browser())
 
 ##################end of task 1 Q1 included as comments#################
 ############q2##############

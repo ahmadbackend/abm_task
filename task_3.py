@@ -143,7 +143,9 @@ async def launch_browser():
         time.sleep(30)
         await browser.close()
 
-asyncio.run(launch_browser())
+
+if __name__ == "__main__":
+    asyncio.run(launch_browser())
 
 
 # match the numbers with the question and return proper indices to click on

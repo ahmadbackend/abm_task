@@ -6,8 +6,7 @@ BASE = "http://localhost:8000"
 print("Submitting captcha...")
 
 r = requests.post(BASE + "/recaptcha/in", json={
-    "sitekey": "6LcXXXX",
-    "url": "https://example.com"
+    "url": "https://cd.captchaaiplus.com/recaptcha-v3-2.php"
 })
 
 task_id = r.json()["taskId"]
